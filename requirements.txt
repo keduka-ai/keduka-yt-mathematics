@@ -1,0 +1,18 @@
+# Keduka YT Mathematics — pinned learner environment.
+#
+# Every pin was verified by headlessly executing lectures/**/*.ipynb
+# (scripts/execute_all.py) on 2026-12-03 in a Python 3.13 environment and
+# is compatible with the devcontainer's Python 3.12 (all >=3.10 wheels).
+#
+# When a new notebook imports a new package, add it here PINNED (==x.y.z) —
+# the pre-commit hook (scripts/check_requirements.py) fails the commit if an
+# import is missing, so this file and the notebooks cannot drift.
+ipykernel==7.4.0
+ipython==9.19.1
+jupyter_client==8.10.0
+nbclient==0.11.0
+nbformat==5.11.1
+numpy==2.4.6
+pandas==3.1.1
+matplotlib==3.11.2
+scipy==1.18.1

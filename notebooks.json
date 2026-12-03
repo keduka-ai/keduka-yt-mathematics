@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "repo": "keduka-ai/keduka-yt-mathematics",
+  "branch": "main",
+  "notebooks": [
+    {
+      "path": "lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb",
+      "filename": "001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb",
+      "title": "introduction to fundamental operations addition subtraction multiplication and division",
+      "buttons": {
+        "codespaces": "https://codespaces.new/keduka-ai/keduka-yt-mathematics?quickstart=1",
+        "colab": "https://colab.research.google.com/github/keduka-ai/keduka-yt-mathematics/blob/main/lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb",
+        "download": "https://raw.githubusercontent.com/keduka-ai/keduka-yt-mathematics/main/lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb"
+      }
+    }
+  ]
+}

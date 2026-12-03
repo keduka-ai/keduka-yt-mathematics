@@ -68,3 +68,13 @@ Released under the MIT License. See [LICENSE](LICENSE) for details.
 <p align="center">
   <sub>© Keduka Cognitive Services · <a href="https://keduka.com">keduka.com</a></sub>
 </p>
+
+<!-- NB-BUTTONS:START -->
+
+## Run a notebook
+
+| Notebook | Codespaces | Colab | Download |
+|---|---|---|---|
+| [introduction to fundamental operations addition subtraction multiplication and division](lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb) | [Codespaces](https://codespaces.new/keduka-ai/keduka-yt-mathematics?quickstart=1) | [Colab](https://colab.research.google.com/github/keduka-ai/keduka-yt-mathematics/blob/main/lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb) | [Download](https://raw.githubusercontent.com/keduka-ai/keduka-yt-mathematics/main/lectures/ch01-arithmetic/s01-basic-operations/001-introduction-to-fundamental-operations-addition-subtraction-multiplication-and-division.ipynb) |
+
+<!-- NB-BUTTONS:END -->
